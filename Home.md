@@ -1,4 +1,6 @@
 Welcome to the kenzo_ubuntu_touch wiki!
+
+ Random stuff that i found helpfull
 # install gcc -7 and g++ -7 
 go to halium root folder 
 
