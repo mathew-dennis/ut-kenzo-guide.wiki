@@ -20,5 +20,5 @@ if its not exiting instantly you are good here too and can move to next step.
 
 if it is exiting something is going wrong check if there is any libs missing and add them and do strace again until it does not exit out.
 
-## logcat 
+## logcat again
 now we can check  Check logcat again to see if sim card is detected by ril deamon.
