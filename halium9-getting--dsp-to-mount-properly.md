@@ -15,7 +15,8 @@ for that we add the following entry ,
 
 lxc.mount.entry = /dsp dsp bind bind,optional 0 0
 
-now check from the container by entering the android shell
+now we need to check from the container by entering in to the android shell ,  
+
 LD_PRELOAD= LD_LIBRARY_PATH= lxc-attach -n android -e -- /bin/sh
 
 ls /dsp
