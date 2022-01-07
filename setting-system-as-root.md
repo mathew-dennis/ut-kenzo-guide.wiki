@@ -1,4 +1,4 @@
-for halium 9 we need the system partition to be build as  system as root . for treble devices it should already be there . please check your boardconfig.mk for the following line if its there you can skip this step.
+for halium 9 we need the system partition to be build as  system-as-root . (for treble devices it should already be there ). please check your boardconfig.mk for the following line if its there you can skip this step.
 
 BOARD_BUILD_SYSTEM_ROOT_IMAGE := true
 
