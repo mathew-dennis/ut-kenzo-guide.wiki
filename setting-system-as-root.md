@@ -13,5 +13,5 @@ BOARD_ROOT_EXTRA_FOLDERS := \
 
 nb: for now this is enough,but you may need to add more mount points depending on ur device .after successful boot do ls -ls / and add folders corresponding to broken symlinks.
 
-This may bring in some context errors refer this commit to fix 
+These changes may bring in some context errors refer this commit to fix 
 https://github.com/gigabyte-1000/android_device_xiaomi_kenzo/commit/3e8ea1e3194c19aa52b0b2618df249d4b1076dca#diff-30b9d15aecb84fc004f83370d35234b955cff4d0640892fe60e3c4a422ae3e3d
